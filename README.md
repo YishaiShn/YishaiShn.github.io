@@ -1,1 +1,1 @@
-# YishaiShn.github.io
+# מאגר התרופות הישראלי
